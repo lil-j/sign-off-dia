@@ -36,3 +36,13 @@ npm run test:e2e   # loads the extension into headless Chrome and closes real ta
 
 The end-to-end test points every hostname at a local HTTPS stub, so it never contacts Instagram or X.
 It needs `openssl` on your `PATH`.
+
+## Chrome Web Store
+
+`store/` holds the listing: the copy and privacy answers in [`store/listing.md`](store/listing.md), and
+the screenshots and promo tiles. The privacy policy is [`PRIVACY.md`](PRIVACY.md).
+
+```sh
+npm run store:render                          # redraw the icons and store graphics from store/src/
+(cd extension && zip -r ../sign-off.zip .)    # the package to upload
+```
