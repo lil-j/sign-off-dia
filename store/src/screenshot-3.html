@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="styles.css"><style>
+.brand{position:absolute;left:72px;top:64px}
+.copy{position:absolute;left:72px;top:138px;width:1100px}
+.copy h1{font-size:62px}
+.copy .lede{margin-top:20px;width:860px}
+.steps{position:absolute;left:72px;right:72px;top:420px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{padding:30px 30px 34px;position:relative}
+.when{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:999px;background:var(--ink);color:#fff;font-family:"JetBrains Mono",monospace;font-size:15.5px;font-weight:650}
+.step.accent .when{background:var(--coral-deep)}
+.step h3{font-size:30px;line-height:1.18;letter-spacing:-0.02em;font-weight:750;margin-top:22px}
+.step p{font-size:19px;line-height:1.5;color:var(--ink-soft);margin-top:12px;font-weight:450}
+.rail{position:absolute;left:96px;right:96px;top:376px;height:2px;background:repeating-linear-gradient(90deg,#d9cfc2 0 8px,transparent 8px 16px)}
+</style></head><body><div class="brand"><svg viewBox="0 0 96 96"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6A45"/><stop offset="1" stop-color="#E9432B"/></linearGradient></defs><rect width="96" height="96" rx="22" fill="url(#bg)"/><path d="M44 24H33a7 7 0 0 0-7 7v34a7 7 0 0 0 7 7h11" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 48h28M60 34l14 14-14 14" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sign Off</span></div>
+<div class="copy">
+  <h1>Two sweeps,<br>so nothing slips back.</h1>
+  <p class="lede">Pages often send a last request as they close, which can set fresh cookies. Sign Off checks again a few seconds later.</p>
+</div>
+<div class="steps">
+  <div class="card step"><span class="when">you</span><h3>Close the tab</h3><p>Or the whole window. Any tab showing instagram.com, x.com or one of their subdomains counts.</p></div>
+  <div class="card step accent"><span class="when">0s</span><h3>Cookies deleted</h3><p>Every cookie for that site is removed straight away, partitioned and subdomain cookies included.</p></div>
+  <div class="card step accent"><span class="when">+3s</span><h3>Second sweep</h3><p>Catches cookies set while the page was closing. Skipped if you have already reopened the site.</p></div>
+</div>
+</body></html>
